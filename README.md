@@ -1,6 +1,6 @@
 # Multimodal sentiment analysis with target-guided reconstruction
 
-Download [SIVP_Code.zip](./SIVP_Code.zip), extract it, and run all commands from the folder containing run.py. The archive includes model sources, dataset configurations, split preparation, training, evaluation and AUILC aggregation. Dataset files, BERT weights and trained checkpoints are not bundled. The experiments used Python 3.8.20, PyTorch 1.13.1 and CUDA 11.7.
+Download [Multiscale-MSA.zip](./Multiscale-MSA.zip), extract it, and run all commands from the folder containing run.py. The archive includes model sources, dataset configurations, split preparation, training, evaluation and AUILC aggregation. Dataset files, BERT weights and trained checkpoints are not bundled. The experiments used Python 3.8.20, PyTorch 1.13.1 and CUDA 11.7.
 
 ```bash
 python -m pip install -r requirements.txt
