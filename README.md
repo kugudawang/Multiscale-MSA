@@ -21,11 +21,11 @@ Run the command for the dataset of interest. The script preserves the original t
 ## Train and evaluate
 
 ```bash
-python run.py train mosi --rate 0.5 --seed 111
-python run.py evaluate mosi --rate 0.5 --seed 111
+python run.py train mosei --rate 0.5 --seed 111
+python run.py evaluate mosei --rate 0.5 --seed 111
 ```
 
-Choose `mosi`, `mosei` or `sims`, a missing rate from 0.0 to 1.0 in steps of 0.1, and seed 111, 1111 or 11111. Each run trains independently. The training script selects the checkpoint with the lowest validation MAE and evaluates it on the test split. The second command reloads that checkpoint and writes predictions and metrics under `runs/mosi/p0.5/s111/evaluation/`. To evaluate a separate trusted checkpoint, use `--checkpoint PATH` with the matching dataset, rate and seed. Use a fresh `--output` directory to repeat training.
+Choose `mosi`, `mosei` or `sims`, a missing rate from 0.0 to 1.0 in steps of 0.1, and seed 111, 1111 or 11111. Each run trains independently. The training script selects the checkpoint with the lowest validation MAE and evaluates it on the test split. The second command reloads that checkpoint and writes predictions and metrics under `runs/mosei/p0.5/s111/evaluation/`. To evaluate a separate trusted checkpoint, use `--checkpoint PATH` with the matching dataset, rate and seed. Use a fresh `--output` directory to repeat training.
 
 The implementation builds on [TFR-Net](https://github.com/thuiar/TFR-Net). The inherited module name is retained for checkpoint compatibility. See [LICENSE](LICENSE).
 
